@@ -29,6 +29,6 @@ This guide walks you through installing and running **PikPak Search Downloader**
 If you prefer running the Python source code directly:
 
 ```bash
-git clone [https://github.com/Pak2Down/pikpak-search-downloader.git](https://github.com/Pak2Down/pikpak-search-downloader.git)
+git clone https://github.com/Pak2Down/pikpak-search-downloader.git
 cd pikpak-search-downloader
 pip install -r requirements.txt
